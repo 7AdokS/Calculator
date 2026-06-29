@@ -1,0 +1,25 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="416" d:DesignHeight="650" 
+        x:Class="Calculator.MainWindow"
+        CanResize="False"
+        Width="416"
+        Height="650"
+        Title="Calculator">
+    
+    <StackPanel>
+        <!-- Меню выбора режима -->
+        <ComboBox x:Name="ModeSelector" Margin="5,5,0,0" FontSize="14" VerticalAlignment="Center" SelectedIndex="0">
+            <ComboBoxItem x:Name="Obichni" Content="Standart"/>
+            <ComboBoxItem x:Name="KursValut" Content="Currency exchange"/>
+            <ComboBoxItem x:Name="Ves" Content="Weight"/>
+            <ComboBoxItem x:Name="Dlina" Content="Length"/>
+            <ComboBoxItem x:Name="Temp" Content="Temperature"/>
+        </ComboBox>
+
+        <!-- Контейнер для динамического содержимого -->
+        <ContentControl x:Name="MainContent"/>
+    </StackPanel>
+</Window>
